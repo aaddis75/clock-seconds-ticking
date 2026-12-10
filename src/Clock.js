@@ -8,11 +8,11 @@ function Clock() {
       setTime(new Date());
       console.log("In timeInterval");
     }, 1000);
-  
+
     return () => {
-  window.clearInterval(timeInterval);
+      window.clearInterval(timeInterval);
     };
-}, []);
+  }, []);
 
   return (
     <p className="clock">
